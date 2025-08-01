@@ -1,0 +1,61 @@
+# PHP
+vendor/
+composer.lock
+*.log
+
+# Environment & Config
+.env
+.env.local
+.env.production
+config/local_config.php
+
+# Uploads & User Generated Content
+uploads/artists/*
+uploads/gallery/*
+uploads/qr_codes/*
+!uploads/artists/.gitkeep
+!uploads/gallery/.gitkeep
+!uploads/qr_codes/.gitkeep
+
+# Cache & Temporary Files
+cache/
+tmp/
+temp/
+logs/
+
+# Database
+*.sql
+*.db
+*.sqlite
+
+# IDE & Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Installation Files
+install/
+installer/
+config/installed.lock
+
+# Backup Files
+backup/
+*.backup
+*.bak
+
+# Node.js (if using npm/yarn)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Development Tools
+phpunit.xml
+.phpunit.result.cache

@@ -1,0 +1,50 @@
+{
+    "name": "artist-portfolio/management-system",
+    "description": "A comprehensive web-based system for managing artist portfolios with QR code generation, advanced analytics tracking, and mobile-responsive design.",
+    "type": "project",
+    "keywords": [
+        "artist",
+        "portfolio",
+        "gallery",
+        "qr-code",
+        "analytics",
+        "php",
+        "mysql",
+        "responsive"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Artist Portfolio Team",
+            "email": "admin@watercolor.lk"
+        }
+    ],
+    "require": {
+        "php": ">=7.4",
+        "ext-pdo": "*",
+        "ext-gd": "*",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "ext-session": "*"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^9.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "ArtistPortfolio\\": "classes/"
+        }
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true
+    },
+    "scripts": {
+        "install-db": "php create_missing_tables.php",
+        "setup-analytics": "php admin/setup_advanced_analytics.php",
+        "test": "phpunit"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
